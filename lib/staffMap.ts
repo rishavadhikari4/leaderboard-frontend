@@ -67,6 +67,7 @@ export const staffImageMap: Record<string, string> = {
   "nest:101":"N_Saujanya",
   "nest:107":"N_Vai",
   "nest:108":"N_Manish",
+  "babal:50":"B_Eva"
 };
 
 /**
