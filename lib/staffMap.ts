@@ -53,7 +53,7 @@ export const staffImageMap: Record<string, string> = {
   "nest:39": "N_Yasoda",
   "sms:d9374296-7647-4312-bc23-b1f6b3254060": "N_Saurya",
   "babal:38": "B_Rispa",
-  "babal:44":"B_mayank",
+  "babal:44": "B_mayank",
   // Generic system/admin accounts shared across brands (not tied to one person)
   "nest:1": "N_Kushal",
   "babal:1": "N_Kushal",
@@ -62,13 +62,15 @@ export const staffImageMap: Record<string, string> = {
   "babal:4": "N_Kushal",
   "sms:4": "N_Kushal",
   "babal:46": "B_Agarata",
-  "nest:97":"N_Sahaj",
-  "nest:100":"N_Migmar",
-  "nest:101":"N_Saujanya",
-  "nest:107":"N_Vai",
-  "nest:108":"N_Manish",
-  "babal:50":"B_Eva",
-  "nest:109":"N_Riya"};
+  "nest:97": "N_Sahaj",
+  "nest:100": "N_Migmar",
+  "nest:101": "N_Saujanya",
+  "nest:107": "N_Vai",
+  "nest:108": "N_Manish",
+  "babal:50": "B_Eva",
+  "nest:109": "N_Riya",
+  "nest:110": "N_Jenish",
+};
 
 /**
  * Returns the image path for a given admin_id scoped to its source
